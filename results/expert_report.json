@@ -1,0 +1,17 @@
+{
+  "before": {
+    "reward": -823.8105706554807,
+    "lap_time_s": 433.3105706554814,
+    "crashes": 149
+  },
+  "after": {
+    "reward": -67.6085199815959,
+    "lap_time_s": 44.60851998159579,
+    "crashes": 2
+  },
+  "requested_laps": 10,
+  "extra_practice_laps": 0,
+  "total_practice_laps": 10,
+  "ready": true,
+  "readiness_rule": "greedy one-lap boundary events <= 2"
+}

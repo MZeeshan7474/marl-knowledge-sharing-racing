@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Knowledge Sharing in Multi-Agent Reinforcement Learning: A Racing Experiment"
+abstract: >-
+  A reproducible tabular Q-learning experiment on a two-lane racing circuit
+  that compares independent learning with shared experience replay under
+  matched seeds, starting models, and update budgets.
+authors:
+  - family-names: Younas
+    given-names: Muhammad Zeeshan
+    orcid: "https://orcid.org/0000-0002-5245-9812"
+version: 1.0.0
+date-released: "2026-12-08"
+license: MIT
+repository-code: "https://github.com/MZeeshan7474/marl-knowledge-sharing-racing"
+keywords:
+  - reinforcement learning
+  - multi-agent systems
+  - knowledge sharing
+  - experience replay
+  - Q-learning

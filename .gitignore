@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.runtime/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated runs (each run writes a new timestamped folder here)
+outputs/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

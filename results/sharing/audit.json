@@ -1,0 +1,48 @@
+{
+  "label": "With knowledge sharing",
+  "duration_s": 867.5712844510545,
+  "initial_model_hashes": {
+    "green": "9bf2b45b34ba8bed64f53d18db3841db15d64a62a4fb2ae23494ad39d6a34dcc",
+    "red": "dc2cb9461e341de019ba5d651b641d4209f37c927cb9d069a3f644890bd9dbef",
+    "blue": "dc2cb9461e341de019ba5d651b641d4209f37c927cb9d069a3f644890bd9dbef"
+  },
+  "budgets": {
+    "green": {
+      "environment_steps": 1800,
+      "td_updates": 0,
+      "shared_updates": 0,
+      "received": 17760,
+      "final_model_hash": "9bf2b45b34ba8bed64f53d18db3841db15d64a62a4fb2ae23494ad39d6a34dcc"
+    },
+    "red": {
+      "environment_steps": 1800,
+      "td_updates": 45000,
+      "shared_updates": 25735,
+      "received": 29760,
+      "final_model_hash": "54068fbab60c0138fde8a1f7f29209df25832ca33690b389067323c42b944294"
+    },
+    "blue": {
+      "environment_steps": 1800,
+      "td_updates": 45000,
+      "shared_updates": 25988,
+      "received": 29760,
+      "final_model_hash": "b6ccb6155faff12b08796b2327c56c898ff3a2a506826beddf8421285cc29c6a"
+    }
+  },
+  "traffic": true,
+  "starting_grid": {
+    "green": [
+      0,
+      -2
+    ],
+    "red": [
+      177,
+      2
+    ],
+    "blue": [
+      174,
+      -2
+    ]
+  },
+  "green_training_laps": 10
+}

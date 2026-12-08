@@ -1,0 +1,11 @@
+{
+  "matched_initial_models": true,
+  "matched_own_step_and_td_budgets": true,
+  "frozen_green_policy": true,
+  "matched_starting_grid": true,
+  "identical_frozen_green_trajectory": false,
+  "no_sharing_messages": 0,
+  "sharing_messages": 1296,
+  "expert_archive_size": 1800,
+  "note": "Shared condition has extra prior information, not extra learner TD updates. Two-lane reservation controller provides passing and following. Traffic can change green travel times despite its frozen policy. Traffic is not part of the Q-table observation; greedy evaluation is solo."
+}

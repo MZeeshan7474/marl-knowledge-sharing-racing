@@ -1,0 +1,38 @@
+{
+  "python": "3.14.0",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "numpy": "2.4.4",
+    "Pillow": "11.3.0",
+    "matplotlib": "3.10.9",
+    "imageio": "2.37.3",
+    "imageio-ffmpeg": "0.6.0",
+    "jupyterlab": "not installed"
+  },
+  "config": {
+    "seed": 42,
+    "expert_laps": 10,
+    "comparison_laps": 10,
+    "segments": 180,
+    "alpha": 0.16,
+    "gamma": 0.9,
+    "replay_updates": 24,
+    "share_every_steps": 12,
+    "share_fraction": 0.6,
+    "share_batch": 60,
+    "expert_epsilon_start": 0.8,
+    "learner_epsilon_start": 0.7,
+    "epsilon_end": 0.04,
+    "recovery_seconds": 2.5,
+    "max_speed_mps": 10.0,
+    "max_extra_expert_laps": 40,
+    "expert_max_crashes": 2,
+    "fps": 30,
+    "playback_speed": 16.0,
+    "video_size": [
+      1920,
+      1080
+    ],
+    "live_every_steps": 90
+  }
+}
